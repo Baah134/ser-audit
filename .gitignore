@@ -1,0 +1,41 @@
+# Data (too large for git)
+raw/*
+!raw/.gitkeep
+features/*
+!features/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment
+.env
+.venv/
+env/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Training artifacts (keep results/runs.csv, ignore checkpoints)
+*.pt
+*.pth
+*.h5
+*.ckpt
+wandb/
